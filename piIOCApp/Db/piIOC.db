@@ -50,6 +50,16 @@ record(bo, "$(MOT)_$(card)_$(axis):stop") {
 	field(OUT, "@piIOC.proto setStop($(card),$(axis)) $(ASYNPORT)")
 	field(PINI, "NO")
 }
+#################################################
+# Caller
+#################################################
+
+record(stringout, "$(MOT)_$(card)_$(axis):caller") {
+        field(DESC, "Experiment Caller")
+        field(VAL, "None")
+        field(PINI, "YES")
+}
+
 #
 #       ON/OFF Motor
 #
